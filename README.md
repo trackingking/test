@@ -58,6 +58,25 @@ npm run build
 4. 运行插件“埋点设计助手”。
 5. 在画布中选择一个元素或 Frame，打开插件生成埋点方案。
 
+### Manifest not valid JSON 排查
+
+如果导入时看到类似错误：
+
+```text
+Manifest not valid JSON: Unexpected non-whitespace character after JSON ...
+```
+
+通常表示 Figma 读取到的 `manifest.json` 文件中，在 JSON 结束后还有额外字符。请检查：
+
+1. 导入的是仓库根目录真实文件 `manifest.json`，不是 README 里的代码块或其它临时文件。
+2. 文件内容必须只包含一个 JSON 对象，最后一行是单独的 `}`，后面不能再有说明文字或第二段 JSON。
+3. 不要把 Markdown 代码围栏一起复制进去，例如不能包含 ```json 或 ```。
+4. 在本地项目根目录运行下面命令确认 JSON 可解析：
+
+   ```bash
+   node -e "JSON.parse(require('fs').readFileSync('manifest.json', 'utf8')); console.log('manifest ok')"
+   ```
+
 ## 接入后端 Agent
 
 插件 UI 默认请求：

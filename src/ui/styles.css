@@ -1,0 +1,211 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color: var(--figma-color-text, #1f2328);
+  background: var(--figma-color-bg, #ffffff);
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+  font-size: 12px;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  background: var(--figma-color-bg-brand, #0d99ff);
+  color: var(--figma-color-text-onbrand, #ffffff);
+  cursor: pointer;
+  font-weight: 600;
+  padding: 9px 12px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin: 12px 0 6px;
+}
+
+input,
+textarea {
+  width: 100%;
+  border: 1px solid var(--figma-color-border, #d0d7de);
+  border-radius: 8px;
+  background: var(--figma-color-bg, #ffffff);
+  color: var(--figma-color-text, #1f2328);
+  outline: none;
+  padding: 9px 10px;
+}
+
+textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+code {
+  border-radius: 4px;
+  background: var(--figma-color-bg-secondary, #f6f8fa);
+  padding: 1px 4px;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 100vh;
+  padding: 16px;
+}
+
+.header,
+.section-title,
+.tracking-card-header,
+.button-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.header h1,
+.panel h2 {
+  margin: 0;
+}
+
+.header h1 {
+  font-size: 20px;
+}
+
+.panel h2 {
+  font-size: 14px;
+}
+
+.eyebrow,
+.hint,
+.muted,
+.status {
+  color: var(--figma-color-text-secondary, #57606a);
+}
+
+.eyebrow {
+  margin: 0 0 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.panel {
+  border: 1px solid var(--figma-color-border, #d0d7de);
+  border-radius: 12px;
+  background: var(--figma-color-bg, #ffffff);
+  padding: 12px;
+}
+
+.selected-card {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.hint {
+  margin: 6px 0 0;
+  line-height: 1.5;
+}
+
+.button-row {
+  justify-content: flex-start;
+  margin-top: 12px;
+}
+
+.secondary-button,
+.outline-button {
+  background: var(--figma-color-bg-secondary, #f6f8fa);
+  color: var(--figma-color-text, #1f2328);
+}
+
+.outline-button {
+  border: 1px solid var(--figma-color-border, #d0d7de);
+}
+
+.screenshot {
+  display: block;
+  width: 100%;
+  max-height: 240px;
+  border: 1px solid var(--figma-color-border, #d0d7de);
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.tracking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.tracking-card {
+  border: 1px solid var(--figma-color-border, #d0d7de);
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.tracking-card p {
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+.tracking-card ul {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0 0 10px;
+  padding-left: 16px;
+}
+
+.tracking-card li {
+  line-height: 1.4;
+}
+
+.tracking-card li span {
+  margin-left: 6px;
+}
+
+.tracking-card-header span,
+.section-title span {
+  border-radius: 999px;
+  background: rgba(255, 0, 0, 0.08);
+  color: #d1242f;
+  font-weight: 700;
+  padding: 2px 8px;
+}
+
+.status {
+  position: sticky;
+  bottom: 0;
+  margin: 0;
+  border: 1px solid var(--figma-color-border, #d0d7de);
+  border-radius: 8px;
+  background: var(--figma-color-bg, #ffffff);
+  padding: 8px;
+  line-height: 1.4;
+}

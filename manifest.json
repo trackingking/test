@@ -1,0 +1,14 @@
+{
+  "name": "埋点设计助手",
+  "api": "1.0.0",
+  "main": "dist/code.js",
+  "ui": "dist/ui.html",
+  "editorType": ["figma"],
+  "networkAccess": {
+    "allowedDomains": [
+      "https://your-agent-backend.com",
+      "http://localhost:3000",
+      "http://127.0.0.1:3000"
+    ]
+  }
+}

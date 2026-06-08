@@ -1,0 +1,37 @@
+{
+  "name": "figma-tracking-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Figma plugin MVP for generating tracking plans and visual annotations.",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run build:plugin -- --watch\" \"npm run build:ui -- --watch\"",
+    "build:plugin": "tsc -p tsconfig.plugin.json",
+    "build:ui": "vite build && node scripts/rename-ui-html.mjs",
+    "build": "npm run build:plugin && npm run build:ui",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "figma",
+    "plugin",
+    "tracking",
+    "analytics"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.128.0",
+    "@types/node": "^25.9.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.2",
+    "concurrently": "^10.0.3",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.16",
+    "vite-plugin-singlefile": "^2.3.3"
+  }
+}
